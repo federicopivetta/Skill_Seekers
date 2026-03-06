@@ -39,6 +39,7 @@ soupsieve==2.8
 sse-starlette==3.0.2
 starlette==0.48.0
 typing-inspection==0.4.2
+pandas
 typing_extensions==4.15.0
 urllib3==2.5.0
 uvicorn==0.38.0
